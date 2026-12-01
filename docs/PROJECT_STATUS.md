@@ -7,7 +7,7 @@
 Agri_Mark est une plateforme qui met en relation les producteurs agricoles/piscicoles avec les acheteurs.
 
 L'objectif est de permettre aux producteurs de publier leurs futures récoltes et aux acheteurs de réserver les produits avant leur arrivée en ville.
-
+  
 ---
 
 # 🔐 BACKEND — Authentification
